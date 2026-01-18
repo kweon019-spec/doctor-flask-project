@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>루틴 상세 - Smart Life Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💊</text></svg>">
+</head>
+<body>
+  <div class="app">
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="home.html" class="nav__brand">← Smart Life Care</a>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="container container--medium" style="padding-top: 2rem; padding-bottom: 2rem;">
+      <div class="card fade-in">
+        <div class="card__header">
+          <h1 id="routineTitle" class="card__title">루틴 이름</h1>
+        </div>
+        
+        <div id="routineContent">
+          <!-- Routine content will be rendered by JavaScript -->
+        </div>
+        
+        <!-- Success Alert -->
+        <div id="successAlert" class="alert alert--success" style="display: none; text-align: center;">
+          <span>✅</span>
+          <span>루틴을 완료했습니다! 홈으로 이동합니다...</span>
+        </div>
+        
+        <!-- Complete Button -->
+        <button id="completeBtn" class="btn btn--success btn--block btn--lg">
+          ✨ 루틴 완료하기
+        </button>
+      </div>
+    </main>
+  </div>
+  
+  <script src="js/app.js"></script>
+</body>
+</html>
+
